@@ -10,7 +10,10 @@ questions =[
             ["Smallest continent in the world?", "Australia", "Europe", "Antarctica", "South America",1],
 ]
 
+prizes = [1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000]
+
 for question in questions:
+    i = 0
     print(question[0])
     print(f"a. {question[1]}")
     print(f"b. {question[2]}")
@@ -25,3 +28,7 @@ for question in questions:
         print(f"Incorrect,The correct answer is: {question[5]}")
         print("better luck next time!")
         break
+    
+    print("you won {prizes[i]} rupees")
+    i +=1
+    
